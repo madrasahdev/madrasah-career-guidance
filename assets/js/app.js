@@ -1,3 +1,5 @@
+/* GitHub Pages cannot send the header that blocks framing, so hide the page if another site frames it. */
+if (window.top !== window.self) document.documentElement.style.display = 'none';
 /* Shared behaviour: menu groups, phone menu panel, remembered language, back to top. No personal data is stored. */
 (function () {
   var root = document.documentElement;
