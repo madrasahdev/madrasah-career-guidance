@@ -1,0 +1,20 @@
+  /* one colour family per field page. --solid (5 Dec 2026) is the calmer fill used behind white icons */
+  [data-field="medical"] {
+    --sun1: #3B78DC; --sun2: #15306A; --halo: #D5E3F7; --ring: rgba(29, 78, 216, .28);
+    --space1: #E6EFFB; --space2: #F6F9FE; --accent: #1D4ED8; --solid: #2F5DA8; --alt-bg: #EEF3FC;
+  }
+  [data-field="engineering"] {
+    --sun1: #23A06B; --sun2: #0A4A33; --halo: #CDEBDC; --ring: rgba(21, 128, 61, .28);
+    --space1: #E3F4EA; --space2: #F5FBF7; --accent: #15803D; --solid: #2E7D4F; --alt-bg: #EAF6EF;
+  }
+  [data-field="arch"] { --sun1: #64748B; --sun2: #1E293B; --halo: #DDE3EA; --ring: rgba(51, 65, 85, .28); --space1: #EDF1F5; --space2: #F8FAFC; --accent: #334155; --solid: #4E5A68; --alt-bg: #EFF2F6; }
+  [data-field="govt"] { --sun1: #6366F1; --sun2: #1E1B4B; --halo: #DCDDFB; --ring: rgba(67, 56, 202, .28); --space1: #ECECFD; --space2: #F8F8FF; --accent: #3730A3; --solid: #44479A; --alt-bg: #EFEFFD; }
+  [data-field="edu"] { --sun1: #84A92B; --sun2: #2F4410; --halo: #E2EDC9; --ring: rgba(77, 124, 15, .28); --space1: #EFF5E3; --space2: #FAFCF5; --accent: #4D7C0F; --solid: #5E7F2A; --alt-bg: #F1F6E6; }
+  [data-field="islamic"] { --sun1: #10B981; --sun2: #064E3B; --halo: #CFEFE2; --ring: rgba(4, 120, 87, .28); --space1: #E4F5EE; --space2: #F6FCF9; --accent: #047857; --solid: #17785A; --alt-bg: #E9F7F1; }
+  [data-field="media"] { --sun1: #EC4899; --sun2: #5B0F35; --halo: #F8D4E6; --ring: rgba(190, 24, 93, .25); --space1: #FCEAF3; --space2: #FFF8FB; --accent: #BE185D; --solid: #B0436E; --alt-bg: #FCEEF5; }
+  [data-field="skills"] { --sun1: #0EA5E9; --sun2: #0C3A57; --halo: #CDEAF7; --ring: rgba(3, 105, 161, .28); --space1: #E3F2FA; --space2: #F5FBFE; --accent: #0369A1; --solid: #2A7AA8; --alt-bg: #E8F4FB; }
+  [data-field="other"] { --sun1: #A8A29E; --sun2: #292524; --halo: #E7E5E4; --ring: rgba(87, 83, 78, .28); --space1: #F2F1EF; --space2: #FAFAF9; --accent: #57534E; --solid: #6E6457; --alt-bg: #F3F2F0; }
+  [data-field="it"] { --sun1: #8B5CF6; --sun2: #3B0F7A; --halo: #E4DAFB; --ring: rgba(109, 40, 217, .28); --space1: #EFE9FD; --space2: #FAF8FF; --accent: #6D28D9; --solid: #6A4C9C; --alt-bg: #F3EEFD; }
+  [data-field="commerce"] { --sun1: #14A3A0; --sun2: #0B4A55; --halo: #CDEFEF; --ring: rgba(14, 116, 144, .28); --space1: #E2F5F6; --space2: #F5FCFC; --accent: #0E7490; --solid: #1F7A82; --alt-bg: #E8F6F7; }
+  [data-field="law"] { --sun1: #C2304F; --sun2: #5C0F22; --halo: #F6D5DC; --ring: rgba(190, 18, 60, .25); --space1: #FBEAEE; --space2: #FEF8F9; --accent: #BE123C; --solid: #A8324A; --alt-bg: #FCEEF1; }
+  [data-field="diploma"] { --sun1: #F59E0B; --sun2: #5C3306; --halo: #FBE5C4; --ring: rgba(180, 83, 9, .28); --space1: #FDF0DC; --space2: #FFFAF2; --accent: #B45309; --solid: #B26A1E; --alt-bg: #FDF2E2; }
